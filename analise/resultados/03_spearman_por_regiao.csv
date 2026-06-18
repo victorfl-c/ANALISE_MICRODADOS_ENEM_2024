@@ -1,0 +1,10 @@
+grupo,par,rho,p_valor,n,interpretacao
+Norte+Nordeste,Renda × CN,0.33,0.211939,16,Fraca
+Norte+Nordeste,Internet × CN,0.7941,0.000239,16,Forte
+Norte+Nordeste,Escol.Pai × CN,0.0174,0.949096,16,Desprezível
+Sul+Sudeste+CO,Renda × CN,0.6985,0.016804,11,Forte
+Sul+Sudeste+CO,Internet × CN,0.7727,0.005299,11,Forte
+Sul+Sudeste+CO,Escol.Pai × CN,0.4472,0.167851,11,Moderada
+Todas as regiões,Renda × CN,0.8475,0.0,27,Muito forte
+Todas as regiões,Internet × CN,0.9335,0.0,27,Muito forte
+Todas as regiões,Escol.Pai × CN,0.5837,0.001391,27,Moderada

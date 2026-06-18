@@ -1,0 +1,29 @@
+# ─── Dados brutos do INEP (arquivos grandes — não cabem no GitHub) ────────────
+DADOS/
+
+# ─── Materiais de referência do INEP (não fazem parte da entrega) ─────────────
+DICIONÁRIO/
+INPUTS/
+LEIA-ME E DOCUMENTOS TÉCNICOS/
+PROVAS E GABARITOS/
+
+# ─── Arquivos internos do Claude Code ─────────────────────────────────────────
+.claude/
+
+# ─── Duplicatas e slides de seminário anterior ────────────────────────────────
+apresentacao_spearman_enem2024 (1).pptx
+Novos_Slides_Palestrante2.pptx
+
+# ─── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.env
+
+# ─── Sistema operacional ──────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
